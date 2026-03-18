@@ -7,7 +7,7 @@ export function Hero({ onBookClick }: { onBookClick: () => void }) {
       <div className="absolute inset-0">
         <img
           src="/images/hero-salon.jpg"
-          alt="Changes Hair Studio interior"
+          alt="Glow Hair Studio interior"
           className="h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-foreground/30" />

@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Changes Hair Studio | Boutique Hair Studio',
-  description: 'Experience quiet luxury at Changes Hair Studio. Expert stylists, personalized service, and timeless elegance in the heart of the city.',
+  title: 'Glow Hair Studio | Boutique Hair Studio',
+  description: 'Experience quiet luxury at Glow Hair Studio. Expert stylists, personalized service, and timeless elegance in the heart of the city.',
   generator: 'v0.app',
   icons: {
     icon: [
