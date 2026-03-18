@@ -8,7 +8,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <a href="#" className="font-serif text-3xl tracking-wide text-background">
-              Changes Hair Studio
+              Glow Hair Studio
             </a>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-background/70">
               A sanctuary of quiet luxury where artistry and elegance converge. Experience personalized hair care in an atmosphere of refined sophistication.
@@ -57,9 +57,9 @@ export function Footer() {
                 <Phone size={16} />
                 <span>(212) 555-1234</span>
               </a>
-              <a href="mailto:hello@changeshairstudio.com" className="flex items-center gap-3 hover:text-background transition-colors">
+              <a href="mailto:hello@glowhairstudio.com" className="flex items-center gap-3 hover:text-background transition-colors">
                 <Mail size={16} />
-                <span>hello@changeshairstudio.com</span>
+                <span>hello@glowhairstudio.com</span>
               </a>
             </div>
           </div>
@@ -67,7 +67,7 @@ export function Footer() {
 
         <div className="mt-16 border-t border-background/20 pt-8">
           <p className="text-center text-xs text-background/50">
-            &copy; {new Date().getFullYear()} Changes Hair Studio. All rights reserved.
+            &copy; {new Date().getFullYear()} Glow Hair Studio. All rights reserved.
           </p>
         </div>
       </div>
